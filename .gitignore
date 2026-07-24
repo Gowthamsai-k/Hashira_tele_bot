@@ -1,0 +1,28 @@
+# Environment secrets - NEVER commit
+.env
+
+# ChromaDB vector store data
+chroma_db/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Uploaded documents
+data/resumes/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
